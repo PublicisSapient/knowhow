@@ -167,52 +167,6 @@ services:
       - MongoDB:mongodb #remove this tag, if you are using managed database
     networks:
       - Network_apps
-#using Kafka is optional, remove kafka-consumers, kafka container and zookeeper, if kafka is is not going to be used for notifications
-  kafka-consumers:
-    image: psknowhow/kafka-consumers:latest
-    restart: on-failure
-    depends_on:
-      - MongoDB
-    tty: true
-    container_name: kafka-consumers
-    volumes:
-      - kafka-consumersvol:/app/properties/
-    mem_limit: 2048m
-    mem_reservation: 1024m
-    ports:
-      - 50020:50020
-    links:
-      - MongoDB:mongodb
-    networks:
-      - Network_apps
-  kafka:
-    image: bitnami/kafka:3.2.1
-    restart: on-failure
-    depends_on:
-      - zookeeper
-    tty: true
-    container_name: kafka
-    mem_limit: 2048m
-    mem_reservation: 1024m
-    environment:
-        #add env variable as mentioned @ https://psknowhow.atlassian.net/wiki/spaces/PSKNOWHOW/pages/45711363/Docker+Environmental+variables
-    ports:
-      - 9092:9092
-    links:
-      - MongoDB:mongodb
-    networks:
-      - Network_apps
-
-  zookeeper:
-    image: zookeeper:3.8.0
-    container_name: zookeeper
-    mem_limit: 2048m
-    mem_reservation: 1024m
-    restart: always
-    ports:
-      - "2181:2181"
-    networks:
-      - Network_apps
 
 
 ########     The following services scm-processor-postgres, scm-processor-rabbitmq, scm-processor-api & scm-processor-core is a Source code manager processor . Uncomment the services and volumes below if you want to integrate with the Knowhow application to fetch Data from SCM tools.
@@ -338,7 +292,6 @@ services:
 
       
 volumes:
-  kafka-consumersrvol:
   azure-board-processorvol:
   azure-pipeline-repovol:
   devops-processorvol:
