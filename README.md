@@ -12,8 +12,8 @@ Please use the appropriate repository based on the component/service you're work
 
 # knowHOW
 
-> knowHOW started its life as an addition of bespoke features on top of Hygieia and embarked its own journey to support the digital transformation of Publicis Sapient clients.A dedicated team of engineers crafted it into a product which stands on its own. 
-PSknowHOW has enabled multiple organization to optimize their ways of working. 
+> knowHOW started its life as an addition of bespoke features on top of Hygieia and embarked on its own journey to support the digital transformation of Publicis Sapient clients. A dedicated team of engineers crafted it into a product which stands on its own. 
+PSknowHOW has enabled multiple organizations to optimize their ways of working. 
 
 knowHOW is a measurement framework that delivers an intuitive, visual dashboard to track key performance indicators (KPIs) across entire organizations transformation programs. It empowers teams with the knowledge of HOW work is progressing, areas of health, as well as achievement gaps and areas for improvement.
 
@@ -24,6 +24,6 @@ This KPI dashboard connects with all the different tools including Product Manag
 For Detailed product documentation and feature list please refer to the link ->
 https://knowhow.suite.publicissapient.com/wiki/spaces/PS/pages/5570561/KnowHOW
 
-For installation instruction please refer to the link -> 
+For installation instructions please refer to the link -> 
 https://knowhow.suite.publicissapient.com/wiki/spaces/PS/pages/7864331/KnowHOW+Installation+Upgrade
 
